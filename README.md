@@ -1,6 +1,6 @@
 # blog.hovanhoa.net
 
-Notes on backend systems, distributed systems, and shipping things that stay calm under load. Part of the `*.hovanhoa.net` family (same design system as [hovanhoa.net](https://hovanhoa.net) and [book.hovanhoa.net](https://book.hovanhoa.net)).
+Notes on backend systems, distributed systems, and shipping things that stay calm under load. Part of the `*.hovanhoa.net` family (same design system as [hovanhoa.net](https://hovanhoa.net)).
 
 - Framework: Next.js 14 (App Router)
 - Language: TypeScript

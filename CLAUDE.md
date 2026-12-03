@@ -14,7 +14,7 @@ npm run format-check  # Check formatting without modifying
 
 ## Architecture
 
-**Next.js 14 personal blog** using the App Router, TypeScript, and Tailwind CSS, built as a static export (`output: 'export'` → `out/`) and served from Cloudflare Workers static assets (`wrangler.jsonc`; deploy with `npm run build && npx wrangler deploy`). Anything that needs a request at runtime (search params, `request.url`) won't build. Part of the `*.hovanhoa.net` family (same `--rd-*` design system as hovanhoa.net, book.hovanhoa.net, etc. — see `DESIGN.md` in the `hovanhoa.net` repo for the full system).
+**Next.js 14 personal blog** using the App Router, TypeScript, and Tailwind CSS, built as a static export (`output: 'export'` → `out/`) and served from Cloudflare Workers static assets (`wrangler.jsonc`; deploy with `npm run build && npx wrangler deploy`). Anything that needs a request at runtime (search params, `request.url`) won't build. Part of the `*.hovanhoa.net` family (same `--rd-*` design system as hovanhoa.net, movie.hovanhoa.net, etc. — see `DESIGN.md` in the `hovanhoa.net` repo for the full system).
 
 This repo was split out of `hovanhoa.net` so the blog has its own subdomain, matching the rest of the family. `hovanhoa.net`'s home page fetches `GET /api/feed.json` (the latest 5 posts; the site is a static export, so `?limit=` is ignored) from this site to render its "latest writing" preview — don't break that response shape (`{ total, posts: [{ slug, title, brief, publishedAt, updatedAt, readTimeInMinutes, coverImage, tags: [{ name, category }] }] }`) without updating the consumer there too.
 
